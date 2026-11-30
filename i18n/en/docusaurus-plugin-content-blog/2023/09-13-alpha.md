@@ -3,7 +3,7 @@ title: Neo Version of Hust Mirror is rolling out for alpha testing!
 authors: mudongliang
 ---
 
-On September 13th, after more than three months of internal testing, the Huazhong University of Science and Technology (HUST) Open Source Mirror Site has officially launched for internal testing, available at the temporary URL [https://mirrors.hust.college](https://mirrors.hust.college). Currently, the open source mirror station has synchronized 27 mirror sources with a data volume of 13TB, and provides two access methods: HTTP and HTTPS.
+On September 13th, after more than three months of internal testing, the Huazhong University of Science and Technology (HUST) Open Source Mirror Site has officially launched for internal testing, available at the temporary URL [https://mirrors.hust.college](https://mirrors.hust.college). Currently, the open source mirror station has synchronized 27 mirror sources with a data volume of 13TB, and provides three access methods: HTTP, HTTPS and RSYNC.
 
 # Open Source Code
 We have now made the front-end and back-end code used by the mirror site publicly available under the Gitee organization (https://gitee.com/dzm91_hust/). We welcome everyone to star🌟!
