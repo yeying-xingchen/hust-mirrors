@@ -3,7 +3,7 @@ title: 华中科技大学开源镜像站上线内测
 authors: mudongliang
 ---
 
-经过三个多月的内部的开发、部署、测试试运行，9月13日，经过三个多月的内部试运行，华中科技大学开源镜像站以 [https://mirrors.hust.college](https://mirrors.hust.college) 上线内测。开源镜像站底层服务器采用鲲鹏 920 处理器，2*48 核心，20T 硬盘。目前，开源镜像站已同步镜像源 27 个，数据量为 13TB，提供 HTTP，HTTPS 和 RSYNC 三种访问方式。
+经过三个多月的内部的开发、部署、测试试运行，9月13日，经过三个多月的内部试运行，华中科技大学开源镜像站以 [https://mirrors.hust.college](https://mirrors.hust.college) 上线内测。开源镜像站底层服务器采用鲲鹏 920 处理器，2*48 核心，20T 硬盘。目前，开源镜像站已同步镜像源 27 个，数据量为 13TB，提供 HTTP 和 HTTPS 两种访问方式。
 
 <!-- truncate -->
 
